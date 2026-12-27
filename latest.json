@@ -1,14 +1,16 @@
 {
- "code": 14,
- "name": "4.4.0",
- "file": "floostan-4.4.0.apk",
+ "code": 15,
+ "name": "4.4.1",
+ "file": "floostan-4.4.1.apk",
  "size": 558824,
- "sha256": "c8c8075ddb532774fe4618a7a48fa68f3717b95d4fcbd3a5291f0e3983915b17",
+ "sha256": "6aada4042b11bfa698b800b55cec0102ccbd589c2e7ab1a06463d4419d8ae1f1",
  "minSdk": 24,
  "ar": [
-  "التحديثات صارت توصلك من جوّا التطبيق"
+  "نسخة صغيرة لنتأكد إن التحديث من جوّا التطبيق شغّال",
+  "ما في شي ثاني تغيّر"
  ],
  "en": [
-  "Updates now reach you inside the app"
+  "A small version to make sure updating inside the app works",
+  "Nothing else has changed"
  ]
 }
