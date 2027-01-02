@@ -1,16 +1,20 @@
 {
- "code": 15,
- "name": "4.4.1",
- "file": "floostan-4.4.1.apk",
- "size": 558824,
- "sha256": "6aada4042b11bfa698b800b55cec0102ccbd589c2e7ab1a06463d4419d8ae1f1",
+ "code": 17,
+ "name": "4.5.1",
+ "file": "floostan-4.5.1.apk",
+ "size": 587628,
+ "sha256": "59d8ffbaf3f439ba2088a6c4f6c08ae199ef90a2c52544735b6bee5c56d3a7c7",
  "minSdk": 24,
  "ar": [
-  "نسخة صغيرة لنتأكد إن التحديث من جوّا التطبيق شغّال",
-  "ما في شي ثاني تغيّر"
+  "الجمعيات صارت مع الادخار، وبتقدر تعدّل كل شي فيها",
+  "يوم الراتب: فلس بيقترح كيف تقسّم راتبك",
+  "نسخة احتياطية تلقائية مشفّرة",
+  "جاهز ينقل بياناتك لنسخة Google Play"
  ],
  "en": [
-  "A small version to make sure updating inside the app works",
-  "Nothing else has changed"
+  "Savings circles now sit with your savings, and you can edit everything in them",
+  "Salary day: Fils suggests how to split your salary",
+  "Automatic encrypted backup",
+  "Ready to move your data to the Google Play version"
  ]
 }
